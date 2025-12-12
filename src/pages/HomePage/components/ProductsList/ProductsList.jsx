@@ -25,7 +25,7 @@ function ProductsList({ refreshTrigger }) {
 
     useEffect(() => {
         fetchProducts();
-    }, [refreshTrigger]); // Обновляем при изменении refreshTrigger
+    }, [refreshTrigger]); 
 
     if (loading) return <div className={styles.loading}>Загрузка товаров...</div>;
     if (error) return <div className={styles.error}>Ошибка: {error}</div>;
